@@ -1,0 +1,167 @@
+{
+  "title": "Brass & Shadow",
+  "acts": [
+    {
+      "id": "act1",
+      "title": "Market Uproar",
+      "scenes": [
+        {
+          "id": "a1s1",
+          "title": "Stolen Heart",
+          "readaloud": "Night fog coils over Cinderwharf. Steam hisses from brass vents as the market erupts\u2014someone just stole the Aether Heart!",
+          "choices": [
+            {
+              "id": "seal-boiler",
+              "label": "Help seal the boiler (STR or Tools)",
+              "flag": "helped_boiler",
+              "dc": 12
+            },
+            {
+              "id": "chase",
+              "label": "Chase the clockwork thief",
+              "flag": "chased_thief",
+              "dc": 12
+            },
+            {
+              "id": "intimidate",
+              "label": "Intimidate the foreman (CHA)",
+              "flag": "intimidated",
+              "dc": 12
+            }
+          ]
+        },
+        {
+          "id": "a1s2",
+          "title": "Leads and Rumors",
+          "readaloud": "Witnesses argue\u2014some blame the Artificers\u2019 Guild, others whisper of the Brazen Choir.",
+          "choices": [
+            {
+              "id": "guild-contact",
+              "label": "Speak to a guild apprentice",
+              "flag": "met_guild",
+              "dc": 11
+            },
+            {
+              "id": "choir-contact",
+              "label": "Find a Choir pamphleteer",
+              "flag": "met_choir",
+              "dc": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act2",
+      "title": "Gears Below",
+      "scenes": [
+        {
+          "id": "a2s1",
+          "title": "Abandoned Boilerworks",
+          "readaloud": "Below the skyrail, rusted catwalks groan over a forest of dead chimneys.",
+          "choices": [
+            {
+              "id": "bypass-trap",
+              "label": "Bypass pressure trap (Tools or Insight)",
+              "flag": "trap_bypassed",
+              "dc": 13
+            },
+            {
+              "id": "force-door",
+              "label": "Force the jammed door (STR)",
+              "flag": "door_forced",
+              "dc": 14
+            }
+          ]
+        },
+        {
+          "id": "a2s2",
+          "title": "Scrap Golem",
+          "readaloud": "A pile of slag knits itself upright, pistons wheezing like a dying organ.",
+          "encounter": "Scrap Golem"
+        }
+      ]
+    },
+    {
+      "id": "act3",
+      "title": "Heist on Rails",
+      "scenes": [
+        {
+          "id": "a3s1",
+          "title": "Board the Zeppelin",
+          "readaloud": "The freight zeppelin hums above, its fins cutting fog like knives.",
+          "choices": [
+            {
+              "id": "roof-run",
+              "label": "Dash across rooftops (ACROBATICS)",
+              "flag": "roof_entry",
+              "dc": 13
+            },
+            {
+              "id": "service-tunnels",
+              "label": "Sneak via service tunnels (STEALTH)",
+              "flag": "tunnel_entry",
+              "dc": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act4",
+      "title": "The Choirmaster",
+      "scenes": [
+        {
+          "id": "a4s1",
+          "title": "Parley with Vell",
+          "readaloud": "Maestra Vell stands by the Heart, cables coiled like serpents around her boots.",
+          "choices": [
+            {
+              "id": "parley",
+              "label": "Argue for reason (PERSUASION)",
+              "flag": "parleyed",
+              "dc": 14
+            },
+            {
+              "id": "duel",
+              "label": "Draw and duel (INITIATIVE)",
+              "flag": "dueled",
+              "dc": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finale",
+      "title": "Heart's Choice",
+      "scenes": [
+        {
+          "id": "f1",
+          "title": "Stabilize or Sacrifice",
+          "readaloud": "The Aether Heart screams like a kettle\u2014pressure needles slam red.",
+          "choices": [
+            {
+              "id": "vent",
+              "label": "Vent the power (save lives, damage district)",
+              "flag": "vented",
+              "dc": 13
+            },
+            {
+              "id": "contain",
+              "label": "Contain the surge (risky)",
+              "flag": "contained",
+              "dc": 15
+            },
+            {
+              "id": "divert",
+              "label": "Divert to hospital (heroic)",
+              "flag": "diverted",
+              "dc": 16
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
